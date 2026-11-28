@@ -32,6 +32,14 @@ jobs:
       - name: Build APK
         run: gradle assembleDebug
 
+      - name: Get Debug SHA-1
+        run: |
+          keytool -list -v \
+            -keystore "$HOME/.android/debug.keystore" \
+            -alias androiddebugkey \
+            -storepass android \
+            -keypass android
+            
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
