@@ -14,11 +14,11 @@
       },
       "oauth_client": [
         {
-          "client_id": "925277316206-dn5q13tihe9gps4mefh67rftc8uhfs7s.apps.googleusercontent.com",
+          "client_id": "925277316206-gh2hvu009arj0m2c5c7d5ge9s86liug5.apps.googleusercontent.com",
           "client_type": 1,
           "android_info": {
             "package_name": "com.k4rma.musikpremium",
-            "certificate_hash": "9bffc7829d5e44c5dd592c3568cbe01c5aaacf17"
+            "certificate_hash": "b132d913f8f8fe9b2cfcbce8f5b624a204da306d"
           }
         },
         {
