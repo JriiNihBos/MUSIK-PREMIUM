@@ -20,12 +20,6 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - name: Restore Debug Keystore
-        uses: actions/cache@v4
-        with:
-          path: ~/.android/debug.keystore
-          key: musik-premium-debug-keystore-v1
-
       - name: Get Debug SHA-1
         run: |
           keytool -list -v \
