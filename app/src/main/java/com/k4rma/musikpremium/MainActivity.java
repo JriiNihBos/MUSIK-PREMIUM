@@ -94,12 +94,21 @@ public class MainActivity extends Activity {
             JSONArray q = new JSONArray(p.getString("playlists","[]"));
             for(int i=0;i<q.length();i++) playlists.add(q.getString(i));
             JSONObject map = new JSONObject(p.getString("playlist_tracks","{}"));
-            for(String key : map.keySet()) {
-                JSONArray ids = map.getJSONArray(key);
-                ArrayList<Integer> values = new ArrayList<>();
-                for(int j=0;j<ids.length();j++) values.add(ids.getInt(j));
-                playlistTracks.put(key, values);
-            }
+
+Iterator<String> keys = map.keys();
+
+while(keys.hasNext()) {
+    String key = keys.next();
+
+    JSONArray ids = map.getJSONArray(key);
+    ArrayList<Integer> values = new ArrayList<>();
+
+    for(int j = 0; j < ids.length(); j++) {
+        values.add(ids.getInt(j));
+    }
+
+    playlistTracks.put(key, values);
+}
         } catch(Exception ignored) {}
     }
 
